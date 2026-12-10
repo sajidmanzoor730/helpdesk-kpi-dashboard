@@ -101,3 +101,7 @@ The app requires internet access to retrieve the official public CSV.
 ---
 
 Built by **Sajid Manzoor** · Technical Support & Operations Analytics
+
+## Data refresh checks
+
+When refreshing public data, compare fiscal-year and report-section coverage with the previous extract. Investigate missing or duplicated summary rows before interpreting KPI changes; do not mix ticket-level practice data with published aggregates.
