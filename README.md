@@ -107,4 +107,4 @@ Built by **Sajid Manzoor** · Technical Support & Operations Analytics
 When refreshing public data, compare fiscal-year and report-section coverage with the previous extract. Investigate missing or duplicated summary rows before interpreting KPI changes; do not mix ticket-level practice data with published aggregates.
 
 <!-- Maintenance verification guidance -->
-**Verification checklist:** Validate ticket counts against the source for the same date range; check zero denominators, missing timestamps and timezone boundaries.
+**How to verify:** In a refresh review, inspect the numerator and denominator separately. Label a period with no eligible observations as not applicable rather than interpreting it as 0% performance. Compare only periods with equivalent source coverage.
